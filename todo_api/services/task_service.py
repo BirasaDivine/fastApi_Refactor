@@ -42,8 +42,8 @@ def update_task(task_id : int , data: TaskUpdate)->Optional[TaskResponse]:
    return TaskResponse(**task)
 
 def delete_task(task_id : int) -> bool:
-   if task_id in models.tasks_db:
-      del models.tasks_db[task_id]
+   if task_id in models.task_db:
+      del models.task_db[task_id]
       return True
    return False
 
